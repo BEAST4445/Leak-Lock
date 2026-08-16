@@ -1,0 +1,7 @@
+{
+  "name": "LeakLock",
+  "description": "Smart LPG & CNG Gas Leak Protection System with real-time detection, auto-shutoff solenoid valve, and emergency alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
